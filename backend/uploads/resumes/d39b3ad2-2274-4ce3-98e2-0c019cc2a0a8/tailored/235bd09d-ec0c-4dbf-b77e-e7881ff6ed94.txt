@@ -1,0 +1,73 @@
+Manasa Kotte 
+
+Software Engineer 2 Candidate 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in front-end and back-end technologies. Proficient in Java, Spring Boot, HTML, CSS, and JavaScript, with experience in developing efficient and user-friendly applications. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Proficient in OOP, Exception Handling, Multithreading, Collections, and Stream API 
+
+Database: 
+- Oracle (SQL) 
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript 
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA 
+
+Version Control: 
+- Github 
+
+Tools & IDE’s: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube 
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01 
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2 
+- SSC, Arunodaya High School, DONDAPADU (2019), CGPA: 9.3 
+
+PROJECTS 
+
+E-commerce Website (2024) 
+- Developed an e-commerce website with features such as product browsing, shopping cart management, and dynamic cart count. 
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface. 
+
+Weather App (2024) 
+- Created a web application that displays real-time weather updates for any city, fetching data from a weather API. 
+- Built using Java (Spring Boot), HTML, CSS, and JavaScript. 
+
+Recipe App (2024) 
+- Developed a web application that helps users find recipes based on ingredients or dish names, fetching data from an API. 
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface. 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT (completion date not specified)

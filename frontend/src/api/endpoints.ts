@@ -1,0 +1,35 @@
+export const API_ENDPOINTS = {
+  auth: {
+    register: '/auth/register',
+    verifyEmail: '/auth/verify-email',
+    login: '/auth/login',
+    refresh: '/auth/refresh',
+    logout: '/auth/logout',
+    forgotPassword: '/auth/forgot-password',
+    resetPassword: '/auth/reset-password',
+    me: '/auth/me',
+  },
+  users: {
+    profile: (id: string) => `/users/${id}/profile`,
+    preferences: (id: string) => `/users/${id}/preferences`,
+    uploadResume: (id: string) => `/users/${id}/upload-resume`,
+    resume: (id: string) => `/users/${id}/resume`,
+    telegramSetup: (id: string) => `/users/${id}/telegram-setup`,
+    linkedinAuth: (id: string) => `/users/${id}/linkedin-auth`,
+  },
+  applications: {
+    list: '/applications',
+    detail: (id: string) => `/applications/${id}`,
+    approve: (id: string) => `/applications/${id}/approve`,
+    reject: (id: string) => `/applications/${id}/reject`,
+    manualAnswers: (id: string) => `/applications/${id}/manual-answers`,
+    stats: '/applications/stats',
+    timeline: '/applications/timeline',
+  },
+  agents: {
+    scoutStart: '/agents/scout/start',
+    scoutStatus: '/agents/scout/status',
+    scoutCancel: '/agents/scout/cancel',
+    scoutJobs: '/agents/scout/jobs',
+  },
+} as const;

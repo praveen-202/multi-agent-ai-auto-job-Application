@@ -1,0 +1,68 @@
+Manasa Kotte 
+
+Contact Information:
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana.
+
+Summary:
+Highly motivated and passionate Full Stack Java Developer with expertise in back-end technologies, including Spring Boot, and front-end technologies like HTML, CSS, and JavaScript. Proficient in problem-solving, coding skills, and team collaboration.
+
+SKILLS
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Kotlin (with a strong foundation in Java, can adapt to Kotlin-based projects)
+
+Database: 
+- Oracle (SQL)
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Version Control: 
+- Github
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION
+
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, (2019), CGPA: 9.3
+
+PROJECTS
+
+- E-commerce Website (Arunodaya High School, DONDAPADU, 2019): 
+  - Developed an e-commerce website with features like product browsing, dynamic shopping cart, and user-friendly interface.
+  - Utilized HTML, CSS, JavaScript, and API integration for a seamless user experience.
+
+- Weather App (2019): 
+  - Created a simple web application that fetches real-time weather updates for any city using a weather API.
+  - Implemented Java (Spring Boot), HTML, CSS, and JavaScript for a user-friendly interface.
+
+- Recipe App (2019): 
+  - Developed a web application that helps users find recipes based on ingredients or dish names using API integration.
+  - Utilized HTML, CSS, JavaScript, and API integration for a seamless user experience.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS
+
+- Full Stack Java Development Training, Naresh IT (Certification not specified)

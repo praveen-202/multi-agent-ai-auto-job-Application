@@ -1,0 +1,79 @@
+Manasa Kotte 
+
+Aspiring Backend Software Engineer 
+
+Contact Information: 
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in back-end technologies, 
+seeking a Backend Engineer position to apply coding skills, problem-solving abilities, and knowledge of Java, 
+Spring Boot, and database systems to develop efficient and scalable applications. 
+
+SKILLS 
+Programming languages: 
+- Core Java
+- Advanced Java
+- Experience with OOP, Exception Handling, Multithreading, Collections, and Stream API. 
+
+Database: 
+- Oracle (SQL) 
+- Proficient in database design and querying. 
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA 
+- Experience with API integration and data persistence. 
+
+Version Control: 
+- Github 
+- Familiarity with version control systems. 
+
+Tools & IDEs: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube 
+- Proficient in using various tools for development, testing, and deployment. 
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+BSC (Computer Science) 
+Government Degree College for Women, Nalgonda (2024) 
+CGPA: 9.01 
+
+INTER (MPC) 
+Kavitha Junior College, Kodad (2021) 
+CGPA: 91.2 
+
+SSC 
+Arunodaya High School, DONDAPADU (2019) 
+CGPA: 9.3 
+
+PROJECTS 
+E-commerce Website 
+- Developed an e-commerce website with dynamic product browsing, shopping cart functionality, and cart count display. 
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface. 
+
+Weather App 
+- Created a web application displaying real-time weather updates for any city. 
+- Integrated live data from a weather API using Java (Spring Boot), HTML, CSS, and JavaScript. 
+
+Recipe App 
+- Designed a web application fetching recipes from an API and displaying step-by-step instructions, ingredients, and images. 
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface. 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training – Naresh IT

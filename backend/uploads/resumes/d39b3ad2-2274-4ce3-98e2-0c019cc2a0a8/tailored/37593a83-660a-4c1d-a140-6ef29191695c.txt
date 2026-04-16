@@ -1,0 +1,59 @@
+Manasa Kotte 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Sr. Full Stack Java Developer with a strong foundation in front-end and back-end technologies, 
+looking to leverage my expertise in Java, Spring Boot, HTML, CSS, and JavaScript to drive innovation and growth in a dynamic team.
+
+SKILLS 
+
+Programming languages: 
+- Proficient in Core Java and Advanced Java, with expertise in OOP, Exception Handling, Multithreading, Collections, and Stream API.
+- Strong understanding of Java frameworks, including Spring Core, Spring Boot Core, and Spring Data JPA.
+
+Database: 
+- Experienced in working with Oracle (SQL) for database management.
+
+Frontend Technologies: 
+- Skilled in HTML, CSS, and JavaScript for building user-friendly and responsive interfaces.
+
+Frameworks and Tools: 
+- Proficient in Maven, Gradle, JUnit, Mockito, SLF4j, Log4j, JMeter, ELK Stack, and SonarQube for efficient project management and testing.
+
+Version Control: 
+- Experienced in using Github for version control and collaboration.
+
+Soft Skills: 
+- Strong leadership qualities, with excellent time management and teamwork skills.
+
+EDUCATION QUALIFICATION 
+  BSC (Computer Science) 
+Government Degree College for Women, Nalgonda|2024|CGPA:9.01 
+
+  INTER (MPC) 
+Kavitha Junior College, kodad|2021|CGPA:91.2 
+
+  SSC 
+Arunodaya High School, DONDAPADU|2019|CGPA:9.3 
+
+PROJECTS 
+
+E-commerce Website 
+- Developed a dynamic e-commerce website using HTML, CSS, JavaScript, and API integration, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically.
+- Utilized local storage for persistence and implemented a user-friendly interface for easy navigation.
+
+Weather App 
+- Designed and developed a simple web application using Java (Spring Boot), HTML, CSS, and JavaScript, fetching real-time weather updates for any city.
+- Presented live data from a weather API in an easy-to-read format.
+
+Recipe App 
+- Created a simple web application using HTML, CSS, JavaScript, and API integration, helping users find delicious recipes based on ingredients or dish names.
+- Fetched recipes from an API and displayed step-by-step instructions, ingredients, and images.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training – Naresh IT

@@ -1,0 +1,85 @@
+Manasa Kotte 
+
+Frontend Developer 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Objective: To leverage my skills in front-end development, problem-solving, and knowledge of Java, Spring Boot, HTML, CSS, and JavaScript to deliver high-quality, user-friendly applications in a dynamic team environment.
+
+Summary: 
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in front-end and back-end technologies. Proficient in developing efficient and scalable applications using Java, Spring Boot, HTML, CSS, and JavaScript.
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Proficient in OOP, Exception Handling, Multithreading, Collections, Stream API
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript
+- Experienced in API integration and local storage for persistence
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Database: 
+- Oracle (SQL)
+
+Version Control: 
+- Github
+
+Tools & IDE’s: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+  BSC (Computer science) 
+
+Government Degree College for Women, Nalgonda|2024|CGPA:9.01 
+
+  INTER (MPC) 
+
+Kavitha Junior College, kodad|2021|CGPA:91.2 
+
+  SSC  
+
+PROJECTS 
+
+E-commerce Website 
+
+- Developed an e-commerce website with user-friendly interface, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically.
+- Technology Used: HTML, CSS, JAVASCRIPT, API
+
+Weather App 
+
+- Created a simple web application that shows real-time weather updates for any city, fetching live data from a weather API.
+- Technology Used: Java (Spring Boot), HTML, CSS, JS
+
+Recipe App 
+
+- Designed a simple web application that helps users find delicious recipes based on ingredients or dish names, fetching recipes from an API.
+- Technology Used: HTML & CSS, JAVASCRIPT, API Integration
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+  Full Stack Java Development Training – Naresh IT

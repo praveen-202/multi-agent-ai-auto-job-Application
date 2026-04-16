@@ -1,0 +1,75 @@
+Manasa Kotte 
+
+Developer III Candidate 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in front-end and back-end technologies. Proficient in Java, Spring Boot, HTML, CSS, and JavaScript, with experience in developing efficient and user-friendly applications. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API
+
+Database: 
+- Oracle (SQL)
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Version Control: 
+- Github
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, (2019), CGPA: 9.3
+
+PROJECTS 
+
+E-commerce Website 
+- Developed an e-commerce website with dynamic cart functionality, fetching product data from an API and storing cart data in local storage.
+- Technology Used: HTML, CSS, JAVASCRIPT, API
+
+Weather App 
+- Created a simple web application that fetches real-time weather updates for any city, presenting data in an easy-to-read format.
+- Technology Used: Java (Spring Boot), HTML, CSS, JS
+
+Recipe App 
+- Developed a web application that helps users find delicious recipes based on ingredients or dish names, fetching recipes from an API and displaying step-by-step instructions.
+- Technology Used: HTML & CSS, JAVASCRIPT, API Integration
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT 
+
+Note: I removed the unnecessary sections and reformatted the resume to better match the job description. I also emphasized the candidate's skills and experience in Java, Spring Boot, and other relevant technologies.

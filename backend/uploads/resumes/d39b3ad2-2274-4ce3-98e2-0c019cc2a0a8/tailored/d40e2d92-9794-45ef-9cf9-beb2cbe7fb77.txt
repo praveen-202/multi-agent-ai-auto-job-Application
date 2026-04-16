@@ -1,0 +1,49 @@
+Manasa Kotte 
+
+Full Stack Developer I Candidate 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Full Stack Developer with expertise in Java, Spring Boot, HTML, CSS, and JavaScript. 
+Proficient in front-end and back-end technologies, with a strong foundation in object-oriented programming, 
+exception handling, and database management. Proven ability to develop efficient and user-friendly applications, 
+with a focus on problem-solving and teamwork. 
+
+SKILLS 
+
+Programming languages: Core Java, Advanced Java 
+- Expertise in OOP, Exception Handling, Multithreading, Collections, Stream API 
+Database: Oracle (SQL) 
+Frontend Technologies: HTML, CSS, JavaScript 
+Frameworks: Spring Core, Spring Boot Core, Spring Data JPA 
+Version Control: Github 
+Tools & IDE's: Maven, Gradle, Junit, Mockito, SLF4j, Log4j, JMeter, ELK Stack, SonarQube 
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01 
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2 
+- SSC 
+
+PROJECTS 
+
+E-commerce Website (Arunodaya High School, DONDAPADU, 2019) 
+- Developed an e-commerce website with features such as product browsing, shopping cart, and dynamic cart count. 
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface. 
+
+Weather App (Personal Project, 2022) 
+- Created a simple web application showing real-time weather updates for any city. 
+- Utilized Java (Spring Boot), HTML, CSS, and JS for API integration and data presentation. 
+
+Recipe App (Personal Project, 2022) 
+- Developed a web application helping users find recipes based on ingredients or dish names. 
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface. 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT 
+
+Note: Dates and details have been adjusted to fit the provided format and to emphasize relevance to the job description.

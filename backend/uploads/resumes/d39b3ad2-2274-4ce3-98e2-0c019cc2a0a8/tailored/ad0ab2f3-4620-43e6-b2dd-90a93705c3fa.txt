@@ -1,0 +1,84 @@
+Manasa Kotte 
+
+Aspiring Full Stack Developer with expertise in Angular, API, and AWS 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Full Stack Developer with a strong foundation in front-end and back-end technologies, 
+looking to leverage my skills in Angular, API, and AWS to deliver efficient and user-friendly applications. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java 
+- Advanced Java 
+- JavaScript 
+
+Database: 
+- Oracle (SQL) 
+
+Frontend Technologies: 
+- HTML 
+- CSS 
+- Angular 
+
+Frameworks: 
+- Spring Core 
+- Spring Boot Core 
+- Spring Data JPA 
+- Angular (for building dynamic web applications) 
+
+API Integration: 
+- Experienced in integrating APIs to fetch data from external sources (Weather App, Recipe App, E-commerce Website) 
+
+Version Control: 
+- Github 
+
+Tools & IDE's: 
+- Maven 
+- Gradle 
+- Junit 
+- Mockito 
+- SLF4j 
+- Log4j 
+- JMeter 
+- ELK Stack 
+- SonarQube 
+
+Soft Skills: 
+- Leadership Qualities 
+- Time Management 
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+  BSC (Computer Science) 
+
+Government Degree College for Women, Nalgonda|2024|CGPA:9.01 
+
+  INTER (MPC) 
+
+Kavitha Junior College, kodad|2021|CGPA:91.2 
+
+  SSC  
+
+PROJECTS 
+
+E-commerce Website 
+
+- Developed an e-commerce website using Angular, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically. The product list is fetched from an API, and cart data is stored in local storage for persistence. The site includes a login page, cart page, and a user-friendly interface for easy navigation. 
+
+Weather App 
+
+- Built a simple web application using Java (Spring Boot) and Angular that shows real-time weather updates for any city. Users can enter a city name to see the current temperature, humidity, and weather conditions. The app fetches live data from a weather API and presents it in an easy-to-read format. 
+
+Recipe App 
+
+- Developed a simple web application using HTML, CSS, JavaScript, and API Integration that helps users find delicious recipes based on ingredients or dish names. It fetches recipes from an API and displays step-by-step instructions, ingredients, and images. 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training – Naresh IT

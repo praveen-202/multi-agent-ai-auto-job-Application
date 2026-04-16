@@ -1,0 +1,51 @@
+Manasa Kotte 
+
+Frontend Developer 
+
+Contact Information 
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary 
+Highly motivated and passionate Java Full Stack Developer with expertise in front-end and back-end technologies. 
+Proficient in developing efficient and user-friendly applications using Java, Spring Boot, HTML, CSS, and JavaScript. 
+Seeking a challenging role as a Frontend Developer to leverage my coding skills, problem-solving abilities, and 
+knowledge of modern web development frameworks.
+
+SKILLS 
+
+Programming languages: Core Java, Advanced Java 
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API 
+Database: Oracle (SQL) 
+Frontend Technologies: HTML, CSS, JavaScript 
+Frameworks: Spring Core, Spring Boot Core, Spring Data JPA 
+Version Control: Github 
+Tools & IDE’s: Maven, Gradle, Junit, Mockito, SLF4j, Log4j, JMeter, ELK Stack, SonarQube 
+
+EDUCATION QUALIFICATION 
+BSC (Computer Science) 
+Government Degree College for Women, Nalgonda (2024) 
+CGPA: 9.01 
+
+PROJECTS 
+
+E-commerce Website 
+- Developed a dynamic e-commerce website using HTML, CSS, JavaScript, and API integration, allowing users to 
+browse products, add them to the shopping cart, and view the cart count dynamically. 
+- Technology Used: HTML, CSS, JAVASCRIPT, API 
+
+Weather App 
+- Created a simple web application using Java (Spring Boot), HTML, CSS, and JavaScript that shows real-time weather 
+updates for any city, fetching live data from a weather API. 
+- Technology Used: Java (Spring Boot), HTML, CSS, JS 
+
+Recipe App 
+- Designed a simple web application using HTML, CSS, JavaScript, and API integration that helps users find delicious 
+recipes based on ingredients or dish names, fetching recipes from an API and displaying step-by-step instructions, 
+ingredients, and images. 
+- Technology Used: HTML & CSS, JAVASCRIPT, API Integration 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+Full Stack Java Development Training – Naresh IT 
+Achieved a strong foundation in Java Full Stack Development through this comprehensive training program.

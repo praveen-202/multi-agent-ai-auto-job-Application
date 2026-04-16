@@ -1,0 +1,63 @@
+Manasa Kotte 
+
+Senior Software Engineer 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary 
+Highly motivated and passionate Senior Java Full Stack Developer with a strong foundation in back-end technologies, 
+experienced in designing and developing scalable, efficient, and user-friendly applications using Java, Spring Boot, 
+and Oracle database. Proven expertise in leading teams, managing projects, and delivering high-quality results under 
+tight deadlines. 
+
+SKILLS 
+
+Programming languages: Core Java, Advanced Java 
+- Proficient in OOP, Exception Handling, Multithreading, Collections, and Stream API 
+- Experienced in API integration, database management, and version control using Git 
+
+Database: Oracle (SQL) 
+- Skilled in database design, implementation, and optimization 
+
+Frameworks: Spring Core, Spring Boot Core, Spring Data JPA 
+- Experienced in building robust and scalable applications using Spring Boot 
+
+Frontend Technologies: HTML, CSS, JavaScript 
+- Proficient in building user-friendly interfaces using HTML, CSS, and JavaScript 
+
+Tools & IDE’s: Maven, Gradle, Junit, Mockito, SLF4j, Log4j, JMeter, ELK Stack, SonarQube 
+- Experienced in using various tools for project management, testing, and monitoring 
+
+Soft Skills: Leadership Qualities, Time Management, Teamwork 
+- Proven track record of leading teams, managing projects, and delivering high-quality results 
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01 
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2 
+- SSC, Arunodaya High School, DONDAPADU (2019), CGPA: 9.3 
+
+PROJECTS 
+
+E-commerce Website 
+- Designed and developed an e-commerce website using Java, Spring Boot, and Oracle database, allowing users to 
+browse products, add them to the shopping cart, and view the cart count dynamically 
+- Implemented API integration, database management, and version control using Git 
+
+Weather App 
+- Developed a simple web application using Java (Spring Boot), HTML, CSS, and JS, showing real-time weather updates 
+for any city 
+- Implemented API integration and data fetching using Spring Boot 
+
+Recipe App 
+- Designed and developed a simple web application using HTML & CSS, JAVASCRIPT, and API integration, helping users 
+find delicious recipes based on ingredients or dish names 
+- Implemented API integration and data fetching using JavaScript 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT 
+
+Note: I have reordered and reframed the existing bullet points to emphasize relevance, incorporated relevant keywords from the job description, and maintained a professional tone and standard resume formatting.

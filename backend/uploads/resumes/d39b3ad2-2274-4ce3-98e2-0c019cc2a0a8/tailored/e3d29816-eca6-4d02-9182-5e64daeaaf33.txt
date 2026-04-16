@@ -1,0 +1,76 @@
+Manasa Kotte 
+
+Full Stack Java Developer 
+
+Contact Information: 
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Full Stack Java Developer with expertise in front-end and back-end technologies. Proven skills in developing efficient and user-friendly applications using Java, Spring Boot, HTML, CSS, and JavaScript. Seeking a challenging role to grow, learn, and contribute to a dynamic team.
+
+SKILLS 
+Programming languages: 
+- Core Java
+- Advanced Java
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API
+
+Database: 
+- Oracle (SQL) for data storage and management
+
+Frontend Technologies: 
+- HTML for structuring content
+- CSS for styling and layout
+- JavaScript for dynamic client-side scripting
+
+Frameworks: 
+- Spring Core for enterprise-level application development
+- Spring Boot Core for rapid application development
+- Spring Data JPA for database interaction
+
+Version Control: 
+- Github for collaborative development and version management
+
+Tools & IDEs: 
+- Maven for project build and management
+- Gradle for build automation
+- Junit and Mockito for unit testing
+- SLF4j and Log4j for logging and monitoring
+- JMeter for performance testing
+- ELK Stack for log analysis and monitoring
+- SonarQube for code quality analysis
+
+Soft Skills: 
+- Leadership qualities for team management
+- Time management for efficient project delivery
+- Teamwork for collaborative development
+
+EDUCATION QUALIFICATION 
+BSC (Computer Science) 
+Government Degree College for Women, Nalgonda (2024) 
+CGPA: 9.01
+
+INTER (MPC) 
+Kavitha Junior College, Kodad (2021) 
+CGPA: 91.2
+
+PROJECTS 
+E-commerce Website 
+- Developed an e-commerce website with features like product browsing, shopping cart management, and dynamic cart count
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface
+- Stored cart data in local storage for persistence
+
+Weather App 
+- Created a web application displaying real-time weather updates for any city
+- Used Java (Spring Boot), HTML, CSS, and JS for a responsive and easy-to-read format
+- Fetched live data from a weather API for accurate updates
+
+Recipe App 
+- Designed a web application helping users find recipes based on ingredients or dish names
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface
+- Displayed step-by-step instructions, ingredients, and images for a seamless user experience
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+Full Stack Java Development Training 
+- Completed at Naresh IT for enhanced skills in Java development

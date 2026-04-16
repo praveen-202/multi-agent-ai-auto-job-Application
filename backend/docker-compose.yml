@@ -1,0 +1,135 @@
+version: "3.9"
+
+# ============================================================
+# AutoJobApplication — Docker Compose (development / staging)
+# ============================================================
+# Services:
+#   api      — Flask REST API (port 5000)
+#   worker   — Celery worker (background tasks)
+#   db       — PostgreSQL 16 (port 5432)
+#   redis    — Redis 7 (port 6379)
+#   flower   — Celery monitoring dashboard (port 5555)
+
+x-app-common: &app-common
+  build:
+    context: .
+    dockerfile: Dockerfile
+  env_file:
+    - .env
+  environment:
+    FLASK_ENV: ${FLASK_ENV:-development}
+    DATABASE_URL: postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-autojobapp}
+    REDIS_URL: redis://redis:6379/0
+    CELERY_BROKER_URL: redis://redis:6379/0
+    CELERY_RESULT_BACKEND: redis://redis:6379/1
+  depends_on:
+    db:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+  restart: unless-stopped
+  networks:
+    - autojob-net
+
+services:
+  # ------------------------------------------------------------------ #
+  # Flask API
+  # ------------------------------------------------------------------ #
+  api:
+    <<: *app-common
+    container_name: autojob_api
+    command: >
+      gunicorn
+      --bind 0.0.0.0:5000
+      --workers 4
+      --worker-class sync
+      --timeout 120
+      --access-logfile -
+      --error-logfile -
+      wsgi:app
+    ports:
+      - "5000:5000"
+    volumes:
+      - .:/app          # Mount source for hot-reload in development
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000/api/v1/auth/me')"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  # ------------------------------------------------------------------ #
+  # Celery worker
+  # ------------------------------------------------------------------ #
+  worker:
+    <<: *app-common
+    container_name: autojob_worker
+    command: celery -A celery_app.celery worker --loglevel=info --concurrency=2
+    volumes:
+      - .:/app
+
+  # ------------------------------------------------------------------ #
+  # PostgreSQL 16
+  # ------------------------------------------------------------------ #
+  db:
+    image: postgres:16-alpine
+    container_name: autojob_db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-autojobapp}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-autojobapp}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - autojob-net
+
+  # ------------------------------------------------------------------ #
+  # Redis 7
+  # ------------------------------------------------------------------ #
+  redis:
+    image: redis:7-alpine
+    container_name: autojob_redis
+    command: redis-server --appendonly yes --maxmemory 256mb --maxmemory-policy allkeys-lru
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - autojob-net
+
+  # ------------------------------------------------------------------ #
+  # Flower — Celery monitoring
+  # ------------------------------------------------------------------ #
+  flower:
+    <<: *app-common
+    container_name: autojob_flower
+    command: celery -A celery_app.celery flower --port=5555 --loglevel=info
+    ports:
+      - "5555:5555"
+    depends_on:
+      - redis
+      - worker
+
+volumes:
+  postgres_data:
+    driver: local
+  redis_data:
+    driver: local
+
+networks:
+  autojob-net:
+    driver: bridge

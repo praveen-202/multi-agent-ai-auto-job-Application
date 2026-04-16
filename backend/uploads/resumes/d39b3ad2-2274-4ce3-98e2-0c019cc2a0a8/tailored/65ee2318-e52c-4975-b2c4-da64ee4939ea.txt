@@ -1,0 +1,72 @@
+Manasa Kotte 
+
+Full Stack Engineer 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Full Stack Engineer with a strong foundation in front-end and back-end technologies, 
+experienced in developing efficient and user-friendly applications using Java, Spring Boot, HTML, CSS, and JavaScript. 
+
+SKILLS 
+Programming languages: 
+- Core Java
+- Advanced Java
+- Proficient in OOP, Exception Handling, Multithreading, Collections, and Stream API 
+Database: 
+- Oracle (SQL) 
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript 
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA 
+Version Control: 
+- Github 
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube 
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+BSC (Computer Science) 
+Government Degree College for Women, Nalgonda (2024) 
+CGPA: 9.01 
+
+INTER (MPC) 
+Kavitha Junior College, Kodad (2021) 
+CGPA: 91.2 
+
+PROJECTS 
+E-commerce Website 
+- Developed an e-commerce website with user-friendly interface, allowing users to browse products, add them to the shopping cart, and view cart count dynamically. 
+- Technology Used: HTML, CSS, JavaScript, API 
+- Achieved persistence of cart data by storing it in local storage. 
+
+Weather App 
+- Created a simple web application that fetches real-time weather updates for any city, displaying current temperature, humidity, and weather conditions. 
+- Technology Used: Java (Spring Boot), HTML, CSS, JS 
+- Utilized live data from a weather API for seamless updates. 
+
+Recipe App 
+- Designed a web application that helps users find delicious recipes based on ingredients or dish names, fetching recipes from an API and displaying step-by-step instructions, ingredients, and images. 
+- Technology Used: HTML & CSS, JavaScript, API Integration 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training – Naresh IT

@@ -1,0 +1,89 @@
+Manasa Kotte 
+
+Senior Java Full Stack Developer 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary 
+Highly motivated and passionate Senior Java Full Stack Developer with a strong foundation in front-end and back-end 
+technologies, seeking a challenging role to leverage my coding skills, problem-solving abilities, and expertise in Java, 
+Spring Boot, HTML, CSS, and JavaScript to develop efficient and user-friendly applications. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java 
+- Advanced Java 
+- Proficient in Object-Oriented Programming (OOP), Exception Handling, Multithreading, Collections, and Stream API 
+
+Database: 
+- Oracle (SQL) 
+
+Frontend Technologies: 
+- HTML 
+- CSS 
+- JavaScript 
+
+Frameworks: 
+- Spring Core 
+- Spring Boot Core 
+- Spring Data JPA 
+
+Version Control: 
+- Github 
+
+Tools & IDEs: 
+- Maven 
+- Gradle 
+- Junit 
+- Mockito 
+- SLF4j 
+- Log4j 
+- JMeter 
+- ELK Stack 
+- SonarQube 
+
+Soft Skills: 
+- Leadership Qualities 
+- Time Management 
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+BSC (Computer Science) 
+Government Degree College for Women, Nalgonda 
+2024 
+CGPA: 9.01 
+
+INTER (MPC) 
+Kavitha Junior College, Kodad 
+2021 
+CGPA: 91.2 
+
+SSC 
+ 
+
+PROJECTS 
+
+E-commerce Website 
+- Developed an e-commerce website with user-friendly interface, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically. 
+- Utilized HTML, CSS, JavaScript, and API to fetch product list and store cart data in local storage for persistence. 
+- Implemented login page, cart page, and user-friendly navigation. 
+
+Weather App 
+- Designed a simple web application to display real-time weather updates for any city, fetching live data from a weather API. 
+- Built the app using Java (Spring Boot), HTML, CSS, and JavaScript. 
+
+Recipe App 
+- Developed a web application to help users find delicious recipes based on ingredients or dish names, fetching recipes from an API. 
+- Utilized HTML, CSS, JavaScript, and API Integration to display step-by-step instructions, ingredients, and images. 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+Full Stack Java Development Training 
+Naresh IT 
+ 
+
+Note: I have reordered and reframed the bullet points to emphasize relevance, incorporated relevant keywords from the job description naturally, and maintained a professional tone and standard resume formatting.

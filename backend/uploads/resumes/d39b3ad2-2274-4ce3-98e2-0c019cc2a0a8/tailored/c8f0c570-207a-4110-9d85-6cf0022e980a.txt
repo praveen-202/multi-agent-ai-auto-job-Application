@@ -1,0 +1,75 @@
+Manasa Kotte 
+
+Developer III Aspirant 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in front-end and back-end 
+technologies, seeking a challenging role as a Developer III at RealPage India. Proficient in Java, Spring Boot, 
+HTML, CSS, and JavaScript, with expertise in developing efficient and user-friendly applications.
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API
+
+Database: 
+- Oracle (SQL)
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Version Control: 
+- Github
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, Arunodaya High School, DONDAPADU (2019), CGPA: 9.3
+
+PROJECTS 
+
+E-commerce Website (2022) 
+- Developed an e-commerce website using HTML, CSS, JavaScript, and API integration, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically.
+- Utilized local storage for persistence and implemented a user-friendly interface for easy navigation.
+
+Weather App (2022) 
+- Created a simple web application using Java (Spring Boot), HTML, CSS, and JavaScript, displaying real-time weather updates for any city.
+- Fetched live data from a weather API and presented it in an easy-to-read format.
+
+Recipe App (2022) 
+- Developed a simple web application using HTML, CSS, JavaScript, and API integration, helping users find delicious recipes based on ingredients or dish names.
+- Fetched recipes from an API and displayed step-by-step instructions, ingredients, and images.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT (2022)

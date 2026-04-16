@@ -1,0 +1,79 @@
+Manasa Kotte 
+
+Software Engineer III - Java Full Stack
+
+Contact Information:
+
+Email: manasakotte018@gmail.com
+Phone: +91-6305367361
+Location: Dondapadu, Kodad, Telangana
+
+Summary:
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in front-end and back-end technologies. Proficient in Java, Spring Boot, HTML, CSS, and JavaScript, with experience in developing efficient and user-friendly applications.
+
+SKILLS
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API
+
+Database: 
+- Oracle (SQL)
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Version Control: 
+- Github
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION
+
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, Arunodaya High School, DONDAPADU (2019), CGPA: 9.3
+
+PROJECTS
+
+- E-commerce Website (2019)
+  - Developed an e-commerce website with user-friendly interface, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically.
+  - Technology Used: HTML, CSS, JAVASCRIPT, API
+
+- Weather App (2019)
+  - Created a simple web application that shows real-time weather updates for any city.
+  - Users can enter a city name to see the current temperature, humidity, and weather conditions.
+  - Technology Used: Java (Spring Boot), HTML, CSS, JS
+
+- Recipe App (2019)
+  - Developed a simple web application that helps users find delicious recipes based on ingredients or dish names.
+  - It fetches recipes from an API and displays step-by-step instructions, ingredients, and images.
+  - Technology Used: HTML & CSS, JAVASCRIPT, API Integration
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS
+
+- Full Stack Java Development Training, Naresh IT
+
+Note: I have reordered and reframed the existing bullet points to emphasize relevance, incorporated relevant keywords from the job description naturally, and maintained a professional tone and standard resume formatting.

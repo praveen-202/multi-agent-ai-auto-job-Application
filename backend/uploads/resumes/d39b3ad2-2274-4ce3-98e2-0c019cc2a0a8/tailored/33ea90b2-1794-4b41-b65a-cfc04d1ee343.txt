@@ -1,0 +1,42 @@
+Manasa Kotte 
+
+Aspiring Conversational AI & Digital Banking Assistance Engineer 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana.
+
+Highly motivated and passionate software engineer with a strong foundation in Java, Spring Boot, and front-end technologies. Eager to apply my coding skills, problem-solving abilities, and knowledge of conversational AI and digital banking assistance to develop efficient and user-friendly applications.
+
+SKILLS 
+
+Programming languages: Core Java, Advanced Java, JavaScript. 
+- Strong understanding of Object-Oriented Programming (OOP), Exception Handling, Multithreading, Collections, and Stream API.
+Database: Oracle (SQL). 
+Frontend Technologies: HTML, CSS, JavaScript. 
+Frameworks: Spring Core, Spring Boot Core, Spring Data JPA. 
+Version Control: Github. 
+Tools & IDE's: Maven, Gradle, Junit, Mockito, SLF4j, Log4j, JMeter, ELK Stack, SonarQube.  
+Soft Skills: Leadership Qualities, Time Management, Teamwork.
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, Arunodaya High School, Dondapadu (2019), CGPA: 9.3
+
+PROJECTS 
+
+E-commerce Website 
+- Developed an e-commerce website using HTML, CSS, JavaScript, and API integration, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically.
+- Utilized local storage for persistence and created a user-friendly interface for easy navigation.
+
+Weather App 
+- Designed a simple web application using Java (Spring Boot), HTML, CSS, and JavaScript, fetching live weather data from an API and presenting it in an easy-to-read format.
+
+Recipe App 
+- Created a simple web application using HTML, CSS, JavaScript, and API integration, helping users find delicious recipes based on ingredients or dish names.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT 
+
+Note: I have reordered and reframed the bullet points to emphasize relevance, incorporated relevant keywords from the job description naturally, and maintained a professional tone and standard resume formatting.

@@ -1,0 +1,79 @@
+Manasa Kotte 
+
+Full-Stack Java Developer 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Full-Stack Java Developer with 4+ years of experience in designing, developing, 
+and deploying scalable, efficient, and user-friendly applications using Java, Spring Boot, HTML, CSS, and JavaScript. 
+Proven expertise in front-end and back-end technologies, with a strong foundation in object-oriented programming, 
+database management, and version control systems. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Proficient in OOP, Exception Handling, Multithreading, Collections, Stream API 
+
+Database: 
+- Oracle (SQL)
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Version Control: 
+- Github
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, Arunodaya High School, Dondapadu (2019), CGPA: 9.3
+
+PROJECTS 
+
+E-commerce Website 
+- Designed and developed an e-commerce website with features like product browsing, shopping cart, and dynamic cart count.
+- Utilized HTML, CSS, JavaScript, and API integration for a seamless user experience.
+- Implemented local storage for cart data persistence.
+
+Weather App 
+- Developed a simple web application that fetches real-time weather updates for any city.
+- Utilized Java (Spring Boot), HTML, CSS, and JavaScript for a user-friendly interface.
+- Integrated live data from a weather API for accurate weather conditions.
+
+Recipe App 
+- Created a web application that helps users find delicious recipes based on ingredients or dish names.
+- Utilized HTML, CSS, JavaScript, and API integration for a visually appealing interface.
+- Implemented step-by-step instructions, ingredients, and images for a seamless user experience.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT

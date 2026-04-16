@@ -1,0 +1,74 @@
+Manasa Kotte 
+
+Software Developer Senior Engineer 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary 
+Highly motivated and passionate Senior Software Developer with a strong foundation in front-end and back-end 
+technologies, seeking a challenging role at Quest Software. Proven expertise in Java, Spring Boot, and various 
+technologies, with a strong focus on developing efficient and user-friendly applications. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API 
+Database: 
+- Oracle (SQL) 
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript 
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA 
+Version Control: 
+- Github 
+Tools & IDE’s: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube 
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01 
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2 
+- SSC 
+
+PROJECTS 
+
+E-commerce Website 
+- Developed an e-commerce website with features such as browsing products, adding them to the shopping cart, 
+  and viewing the cart count dynamically. 
+- Utilized HTML, CSS, JavaScript, and API integration for a user-friendly interface. 
+- Technology Used: HTML, CSS, JAVASCRIPT, API 
+
+Weather App 
+- Created a simple web application that shows real-time weather updates for any city. 
+- Users can enter a city name to see the current temperature, humidity, and weather conditions. 
+- Utilized Java (Spring Boot), HTML, CSS, and JS for API integration. 
+- Technology Used: Java (Spring Boot), HTML, CSS, JS 
+
+Recipe App 
+- Developed a simple web application that helps users find delicious recipes based on ingredients or dish names. 
+- Utilized HTML & CSS, JAVASCRIPT, and API integration for a user-friendly interface. 
+- Technology Used: HTML & CSS, JAVASCRIPT, API Integration 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT

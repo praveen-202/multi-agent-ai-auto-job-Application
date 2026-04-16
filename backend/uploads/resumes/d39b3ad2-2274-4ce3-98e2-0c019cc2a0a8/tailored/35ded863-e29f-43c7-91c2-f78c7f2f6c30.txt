@@ -1,0 +1,68 @@
+Manasa Kotte 
+
+Java Backend Developer 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary 
+Highly motivated and passionate Java Backend Developer with expertise in Java, Spring Boot, and Oracle database management. Proficient in developing efficient and scalable applications using Java, Spring Core, and Spring Data JPA. Seeking a challenging role in a dynamic team to apply my coding skills, problem-solving abilities, and knowledge of Java technologies.
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API
+
+Database: 
+- Oracle (SQL) for efficient data management and querying
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA for seamless database integration
+
+Version Control: 
+- Github for collaborative development and version management
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, Arunodaya High School, DONDAPADU (2019), CGPA: 9.3
+
+PROJECTS 
+
+E-commerce Website 
+- Developed a dynamic e-commerce website using Java, Spring Boot, HTML, CSS, and JavaScript, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically.
+- Integrated API for product list fetching and local storage for cart data persistence.
+
+Weather App 
+- Created a simple web application using Java (Spring Boot), HTML, CSS, and JavaScript, displaying real-time weather updates for any city.
+- Fetched live data from a weather API and presented it in an easy-to-read format.
+
+Recipe App 
+- Developed a web application using HTML, CSS, JavaScript, and API integration, helping users find delicious recipes based on ingredients or dish names.
+- Fetched recipes from an API and displayed step-by-step instructions, ingredients, and images.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT

@@ -1,0 +1,87 @@
+Manasa Kotte 
+
+Full Stack Developer 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Full Stack Developer with expertise in front-end and back-end technologies, 
+looking to leverage my skills in Java, Spring Boot, HTML, CSS, and JavaScript to drive innovation and growth in a 
+dynamic team. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Proficient in OOP, Exception Handling, Multithreading, Collections, Stream API
+
+Database: 
+- Oracle (SQL)
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Version Control: 
+- Github
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+  BSC (Computer science) 
+
+Government Degree College for Women, Nalgonda|2024|CGPA:9.01 
+
+  INTER (MPC) 
+
+Kavitha Junior College, kodad|2021|CGPA:91.2 
+
+  SSC  
+
+PROJECTS 
+
+E-commerce Website 
+
+- Developed an e-commerce website with dynamic cart functionality, fetching product list from an API and 
+storing cart data in local storage for persistence.
+- Utilized HTML, CSS, JAVASCRIPT, and API for a user-friendly interface and seamless navigation.
+
+Weather App 
+
+- Designed a simple web application displaying real-time weather updates for any city, fetching live data from a 
+weather API and presenting it in an easy-to-read format.
+- Leveraged Java (Spring Boot), HTML, CSS, and JS for a robust and efficient solution.
+
+Recipe App 
+
+- Created a web application helping users find delicious recipes based on ingredients or dish names, fetching 
+recipes from an API and displaying step-by-step instructions, ingredients, and images.
+- Utilized HTML & CSS, JAVASCRIPT, and API Integration for a visually appealing and user-friendly interface.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training – Naresh IT

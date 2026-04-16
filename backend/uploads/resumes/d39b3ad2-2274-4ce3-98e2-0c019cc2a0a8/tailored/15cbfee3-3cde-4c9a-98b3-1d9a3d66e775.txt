@@ -1,0 +1,77 @@
+Manasa Kotte 
+
+Aspiring Front-End Developer 
+
+Contact Information: 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate front-end developer with a strong foundation in HTML, CSS, JavaScript, and Java. 
+Eager to apply my coding skills, problem-solving abilities, and knowledge of front-end technologies to develop 
+efficient and user-friendly applications. 
+
+SKILLS 
+
+Programming languages: 
+- Proficient in Core Java and Advanced Java 
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, Stream API 
+
+Frontend Technologies: 
+- Expertise in HTML, CSS, JavaScript 
+- Experience with API integration for dynamic data fetching 
+
+Frameworks: 
+- Familiarity with Spring Core and Spring Boot Core 
+
+Database: 
+- Proficient in Oracle (SQL) 
+
+Version Control: 
+- Experience with Github 
+
+Tools & IDE’s: 
+- Proficient in Maven, Gradle, Junit, Mockito, SLF4j, Log4j, JMeter, ELK Stack, SonarQube 
+
+Soft Skills: 
+- Leadership Qualities 
+- Time Management 
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+  BSC (Computer science) 
+
+Government Degree College for Women, Nalgonda|2024|CGPA:9.01 
+
+  INTER (MPC) 
+
+Kavitha Junior College, kodad|2021|CGPA:91.2 
+
+  SSC  
+
+PROJECTS 
+
+E-commerce Website 
+
+ Developed an e-commerce website allowing users to browse products, add them to the shopping cart, and 
+view the cart count dynamically. The product list is fetched from an API, and cart data is stored in local 
+storage for persistence. The site includes a login page, cart page, and a user-friendly interface for easy 
+navigation. 
+
+Weather App 
+
+ The Weather App is a simple web application that shows real-time weather updates for any city. Users can 
+enter a city name to see the current temperature, humidity, and weather conditions. The app fetches live 
+data from a weather API and presents it in an easy-to-read format. 
+
+Recipe App 
+
+  The Recipe App is a simple web application that helps users find delicious recipes based on ingredients or 
+dish names. It fetches recipes from an API and displays step-by-step instructions, ingredients, and images. 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+  Full Stack Java Development Training – Naresh IT 
+
+Note: I have reordered the sections to prioritize the most relevant information for a front-end developer role. I have also reframed the bullet points to emphasize the candidate's skills and experiences in front-end technologies.

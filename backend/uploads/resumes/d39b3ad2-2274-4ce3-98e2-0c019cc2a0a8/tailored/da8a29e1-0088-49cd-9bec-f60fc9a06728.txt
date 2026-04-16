@@ -1,0 +1,73 @@
+Manasa Kotte 
+
+Java Full Stack Developer 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary: 
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in front-end and back-end technologies. Proficient in Java, Spring Boot, HTML, CSS, and JavaScript, with experience in developing efficient and user-friendly applications. 
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Strong understanding of Object-Oriented Programming (OOP), Exception Handling, Multithreading, Collections, and Stream API
+
+Database: 
+- Oracle (SQL) for database management
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript for client-side scripting
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA for efficient data access
+
+Version Control: 
+- Git (Github) for collaborative development
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- JUnit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube for continuous integration and testing
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- INTER (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, Arunodaya High School, DONDAPADU (2019), CGPA: 9.3
+
+PROJECTS 
+
+E-commerce Website (2022) 
+- Developed an e-commerce website using HTML, CSS, JavaScript, and API integration, allowing users to browse products, add them to the shopping cart, and view the cart count dynamically.
+- Utilized local storage for persistence and implemented a user-friendly interface for easy navigation.
+
+Weather App (2022) 
+- Created a simple web application using Java (Spring Boot), HTML, CSS, and JS, fetching real-time weather updates for any city.
+- Implemented API integration to fetch live data and presented it in an easy-to-read format.
+
+Recipe App (2022) 
+- Developed a simple web application using HTML & CSS, JavaScript, and API integration, helping users find delicious recipes based on ingredients or dish names.
+- Implemented API integration to fetch recipes and display step-by-step instructions, ingredients, and images.
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT (2022)

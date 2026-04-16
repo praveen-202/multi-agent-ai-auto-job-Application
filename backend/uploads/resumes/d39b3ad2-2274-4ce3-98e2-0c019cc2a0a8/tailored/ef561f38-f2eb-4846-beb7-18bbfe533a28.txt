@@ -1,0 +1,80 @@
+Manasa Kotte 
+
+Senior Java Developer & Consultant 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Objective: 
+To leverage my expertise in Java Microservices, Node JS, and full-stack development to drive business growth and innovation as a Senior Consultant at Deloitte.
+
+Summary: 
+Highly motivated and passionate Java Full Stack Developer with a strong foundation in front-end and back-end technologies, seeking a challenging role in a dynamic team. Proficient in Java, Spring Boot, Node JS, and various other technologies to develop efficient and user-friendly applications.
+
+SKILLS 
+
+Programming languages: 
+- Core Java
+- Advanced Java
+- Node JS
+
+Database: 
+- Oracle (SQL)
+
+Frontend Technologies: 
+- HTML
+- CSS
+- JavaScript
+
+Frameworks: 
+- Spring Core
+- Spring Boot Core
+- Spring Data JPA
+
+Version Control: 
+- Github
+
+Tools & IDE's: 
+- Maven
+- Gradle
+- Junit
+- Mockito
+- SLF4j
+- Log4j
+- JMeter
+- ELK Stack
+- SonarQube
+
+Soft Skills: 
+- Leadership Qualities
+- Time Management
+- Teamwork
+
+EDUCATION QUALIFICATION 
+- BSC (Computer Science), Government Degree College for Women, Nalgonda (2024), CGPA: 9.01
+- Intermediate (MPC), Kavitha Junior College, Kodad (2021), CGPA: 91.2
+- SSC, Arunodaya High School, DONDAPADU (2019), CGPA: 9.3
+
+PROJECTS 
+
+E-commerce Website 
+- Developed an e-commerce website with features like browsing products, adding them to the shopping cart, and viewing the cart count dynamically.
+- Utilized API integration, local storage for persistence, and a user-friendly interface for easy navigation.
+- Technology Used: HTML, CSS, JAVASCRIPT, API
+
+Weather App 
+- Created a simple web application that shows real-time weather updates for any city.
+- Users can enter a city name to see the current temperature, humidity, and weather conditions.
+- Utilized Java (Spring Boot), HTML, CSS, JS, and API integration.
+- Technology Used: Java (Spring Boot), HTML, CSS, JS
+
+Recipe App 
+- Developed a simple web application that helps users find delicious recipes based on ingredients or dish names.
+- Utilized API integration and displayed step-by-step instructions, ingredients, and images.
+- Technology Used: HTML & CSS, JAVASCRIPT, API Integration
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+- Full Stack Java Development Training, Naresh IT

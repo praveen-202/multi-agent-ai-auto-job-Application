@@ -1,0 +1,87 @@
+Manasa Kotte 
+
+Full Stack Engineer 
+
+Contact Information 
+
+Email: manasakotte018@gmail.com 
+Phone: +91-6305367361 
+Location: Dondapadu, Kodad, Telangana 
+
+Summary 
+Highly motivated and passionate Full Stack Engineer with expertise in Java, Spring Boot, and front-end technologies. 
+Proficient in developing efficient and user-friendly applications using Java, HTML, CSS, and JavaScript. 
+Seeking a challenging role to grow, learn, and contribute to a dynamic team.
+
+SKILLS 
+
+Programming languages: 
+- Core Java 
+- Advanced Java 
+- Strong understanding of OOP, Exception Handling, Multithreading, Collections, and Stream API 
+
+Database: 
+- Oracle (SQL) 
+
+Frontend Technologies: 
+- HTML 
+- CSS 
+- JavaScript 
+
+Frameworks: 
+- Spring Core 
+- Spring Boot Core 
+- Spring Data JPA 
+
+Version Control: 
+- Github 
+
+Tools & IDEs: 
+- Maven 
+- Gradle 
+- Junit 
+- Mockito 
+- SLF4j 
+- Log4j 
+- JMeter 
+- ELK Stack 
+- SonarQube 
+
+Soft Skills: 
+- Leadership Qualities 
+- Time Management 
+- Teamwork 
+
+EDUCATION QUALIFICATION 
+BSC (Computer Science) 
+Government Degree College for Women, Nalgonda (2024) 
+CGPA: 9.01 
+
+INTER (MPC) 
+Kavitha Junior College, Kodad (2021) 
+CGPA: 91.2 
+
+SSC 
+ 
+
+PROJECTS 
+
+E-commerce Website (2023) 
+- Developed an e-commerce website with user-friendly interface and dynamic cart count 
+- Fetched product list from API and stored cart data in local storage for persistence 
+- Implemented login page, cart page, and easy navigation 
+- Technology Used: HTML, CSS, JavaScript, API 
+
+Weather App (2023) 
+- Created a simple web application showing real-time weather updates for any city 
+- Fetched live data from weather API and presented in easy-to-read format 
+- Technology Used: Java (Spring Boot), HTML, CSS, JS 
+
+Recipe App (2023) 
+- Developed a web application helping users find delicious recipes based on ingredients or dish names 
+- Fetched recipes from API and displayed step-by-step instructions, ingredients, and images 
+- Technology Used: HTML & CSS, JavaScript, API Integration 
+
+CERTIFICATIONS, TRAINING & ACHIEVEMENTS 
+Full Stack Java Development Training - Naresh IT 
+(Training Date: Not specified)
